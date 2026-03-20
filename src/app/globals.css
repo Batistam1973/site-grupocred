@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0A1B49;
+  --color-accent: #06B4C2;
+  --color-background: #FFFFFF;
+  --color-foreground: #171717;
+
+  --font-sans: var(--font-manrope), sans-serif;
+  --font-manrope: var(--font-manrope), sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    @apply antialiased font-sans;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-bold text-primary tracking-tight;
+  }
+}
